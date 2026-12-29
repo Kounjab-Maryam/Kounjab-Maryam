@@ -29,7 +29,7 @@ Passionnée par le développement informatique, les bases de données et les nou
 
 ## 💼 Expérience professionnelle
 
-### Stage d'initiation – École Supérieure de Technologie de Sidi Bennour
+### Stage d'initiation – École Supérieure de Technologie de Sidi Bennour(1 mois)
 
 - Conception et développement d'une application web pour l'inscription des étudiants aux concours de l'ESTSB.
 - Développement d'interfaces web pour les candidats et les administrateurs.
