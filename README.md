@@ -115,7 +115,7 @@ Passionnée par le développement informatique, les bases de données et les nou
 
 ## 📫 Contact
 
-- 📧 **Email :** kounjab.m437@ucd.ac.ma
+- 📧 **Email :** kounjabmaryam@gmail.com
 - 💼 **LinkedIn :** Maryam Kounjab
 - 📍 **Localisation :** Sidi Bennour, Maroc
 
