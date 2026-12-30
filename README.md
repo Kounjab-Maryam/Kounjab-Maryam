@@ -24,8 +24,8 @@ Passionnée par le développement informatique, les bases de données et les nou
 
 | Période | Diplôme / Formation | Établissement |
 |:---|:---|:---|
-| 2025 – 2027 | **DUT en Génie Informatique** | EST Sidi Bennour |
-| 2024 – 2025 | **Baccalauréat Sciences Physiques – Mention Très Bien** | Lycée |
+| 2025 – 2027 | **DUT en Génie Informatique** | École Supérieure de Technologie de Sidi Bennour |
+| 2024 – 2025 | **Baccalauréat Sciences Physiques – Mention Très Bien** | Lycée Ibn Albannae EL Morakkochi |
 
 ## 💼 Expérience professionnelle
 
